@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp-outputDemo/ConsoleApp-outputDemo.csproj" />
+  <Project Path="ConsoleApp-user_input_Demo/ConsoleApp-user_input_Demo.csproj" Id="cbb9a980-64e5-49d5-9bf5-d23ad6a71696" />
+  <Project Path="ConsoleApp.VariablesDemo/ConsoleApp.VariablesDemo.csproj" Id="272e429c-df04-47d3-9fae-8050c545f6ae" />
+</Solution>
